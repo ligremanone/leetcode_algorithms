@@ -1,0 +1,9 @@
+[project]
+name = "leetcode-algorithms"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "mypy>=1.19.1",
+    "ruff>=0.15.1",
+]
