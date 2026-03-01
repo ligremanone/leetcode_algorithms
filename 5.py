@@ -3,15 +3,15 @@ class Solution:
     def __init__(self):
         self.ans = ""
 
-    def update_ans(self, l: int, r: int, s: str):
-        while l >= 0 and r < len(s) and s[l] == s[r]:
-            if r - l + 1 > len(self.ans):
-                self.ans = s[l : r + 1]
-            l -= 1
-            r += 1
+    def update_ans(self, left: int, right: int, text: str):
+        while left >= 0 and right < len(text) and text[left] == text[right]:
+            if right - left + 1 > len(self.ans):
+                self.ans = text[left : right + 1]
+            left -= 1
+            right += 1
 
-    def longestPalindrome(self, s: str) -> str:
-        for i in range(len(s)):
-            self.update_ans(i, i, s)
-            self.update_ans(i, i + 1, s)
+    def longestPalindrome(self, text: str) -> str:
+        for i in range(len(text)):
+            self.update_ans(i, i, text)
+            self.update_ans(i, i + 1, text)
         return self.ans

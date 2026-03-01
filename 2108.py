@@ -5,14 +5,14 @@ from typing import List
 class Solution:
     def firstPalindrome(self, words: List[str]) -> str:
         for word in words:
-            l, r = 0, len(word) - 1
+            left, right = 0, len(word) - 1
             is_palindrome = True
-            while l < r:
-                if word[l] != word[r]:
+            while left < right:
+                if word[left] != word[right]:
                     is_palindrome = False
                     break
-                l += 1
-                r -= 1
+                left += 1
+                right -= 1
             if is_palindrome:
                 return word
         return ""

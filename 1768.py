@@ -1,4 +1,3 @@
-from typing import List
 
 
 # https://leetcode.com/problems/merge-strings-alternately/description/

@@ -8,11 +8,11 @@ def isBadVersion(version: int) -> bool:
 # https://leetcode.com/problems/first-bad-version/description/
 class Solution:
     def firstBadVersion(self, n: int) -> int:
-        l, r = 1, n
-        while l <= r:
-            mid = (l + r) // 2
+        left, right = 1, n
+        while left <= right:
+            mid = (left + right) // 2
             if isBadVersion(mid):
-                r = mid - 1
+                right = mid - 1
             else:
-                l = mid + 1
-        return l
+                left = mid + 1
+        return left

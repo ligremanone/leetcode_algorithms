@@ -5,20 +5,20 @@ from typing import List
 class Solution:
     def targetIndices(self, nums: List[int], target: int) -> List[int]:
         nums = sorted(nums)
-        l, r = 0, len(nums) - 1
-        while l <= r:
-            mid = (l + r) // 2
+        left, right = 0, len(nums) - 1
+        while left <= right:
+            mid = (left + right) // 2
             if nums[mid] <= target:
-                l = mid + 1
+                left = mid + 1
             else:
-                r = mid - 1
-        upper = r
-        l, r = 0, len(nums) - 1
-        while l <= r:
-            mid = (l + r) // 2
+                right = mid - 1
+        upper = right
+        left, right = 0, len(nums) - 1
+        while left <= right:
+            mid = (left + right) // 2
             if nums[mid] >= target:
-                r = mid - 1
+                right = mid - 1
             else:
-                l = mid + 1
-        lower = l
+                left = mid + 1
+        lower = left
         return [i for i in range(lower, upper + 1)]

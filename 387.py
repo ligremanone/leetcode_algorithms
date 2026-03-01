@@ -1,4 +1,3 @@
-from typing import List
 
 
 # https://leetcode.com/problems/first-unique-character-in-a-string/description/
